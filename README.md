@@ -7,6 +7,18 @@
 <p align="center"><strong>InstaCONNECT. &nbsp; InstaPatch. &nbsp; InstaSMILE.</strong></p>
 <p align="center">0.7.13 beta &nbsp; · &nbsp; Apple silicon &nbsp; · &nbsp; macOS 14+ &nbsp; · &nbsp; Standalone</p>
 
+<h2 align="center">
+<a href="https://github.com/DLSLi/R3Razurection/releases/download/v0.7.13/R3Razurection-0.7.13-macOS-arm64.zip">
+⬇️ DOWNLOAD R3 RAZURECTION FOR MAC
+</a>
+</h2>
+
+<p align="center">
+<strong>FREE BETA • v0.7.13 • Apple Silicon • macOS 14+</strong><br>
+🎁 A Christmas gift from SNÖ SOUND<br><br>
+<a href="https://github.com/DLSLi/R3Razurection/releases/tag/v0.7.13">Release Notes &amp; Checksums</a>
+</p>
+
 Turn the big dial, pick a program and put your four favorite controls under your fingers. R3 Razurection is a native Mac editor and librarian for the KORG R3 synthesizer and vocoder. The R3 plays the sound. Your Mac shows you what’s happening inside the patch.
 
 **Get the Mac app** — Open **Releases → v0.7.13 → Assets** on this repository and choose **R3Razurection-0.7.13-macOS-arm64.zip**. GitHub’s automatic source archives contain the illustrated guides. The app is in the named Mac ZIP.
