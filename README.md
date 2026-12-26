@@ -11,9 +11,8 @@
 <a href="https://github.com/DLSLi/R3Razurection/releases/download/v0.7.13/R3Razurection-0.7.13-macOS-arm64.zip">
 ⬇️ DOWNLOAD R3 RAZURECTION FOR MAC
 </a>
-  <a href=" https://github.com/DLSLi/R3Razurection/blob/main/Player-Guide.md">
-⬇️ DOWNLOAD R3 RAZURECTION PLAYER GUIDE
-</a>
+  <h2 align="center">
+  <a href="https://github.com/DLSLi/R3Razurection/blob/main/Player-Guide.md">⬇️ DOWNLOAD R3 RAZURECTION PLAYER GUIDE</a>
 </h2>
 
 <p align="center">
